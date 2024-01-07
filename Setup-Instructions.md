@@ -36,6 +36,29 @@ Navigate to that directory, and try to set up an environment using the following
 
 `conda env create –file environments/requirements_sklearn.yml`
 
+### Instructions for Met Office
+
 Conda can be quite slow at times to resolve dependencies, especially on the Met Office linux systems. To get around this I have created a “lock file”. This specifies the exact version  of each library and so gets around the problems of dependency resolution, but is a lot less portable and so tends to break after a short time or not work for some people. Install the lock file by running this command (on spice): 
 
 `conda env create –file environments/req_sklearn_spice_lock.yml`
+
+## Sample data
+
+The notebooks use sample data that is available at the links below.  There are 4 datasets. They should be downloaded into a directory where the notebooks can load them
+
+* Rotors example - [Zenodo link](https://zenodo.org/records/7022648)
+  * Additional Rotors data - [Google Drive link](https://drive.google.com/file/d/1nM4DLxdy__bcY3OM692c2xOTibVJDcxL/view?usp=sharing)
+* XBT dataset - [zenodo link](https://zenodo.org/records/7390654)
+* Precipitation Rediagnosis - [Zenodo link](https://zenodo.org/records/10465258)
+
+## Running the notebooks
+
+To run the notebook, you should run the commands below. The environment variable is to tell the notebook where to find the sample data from the previous section.
+
+```
+export ML_TUTORIAL_DIR=/path/to/sample/data
+conda activate ml_weather_tutorial_skl
+jupyter lab --port 1234
+```
+
+NB `/path/to/sample/data/` should be replaced with the actual data path.
