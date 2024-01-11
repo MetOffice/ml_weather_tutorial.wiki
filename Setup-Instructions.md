@@ -4,11 +4,13 @@ If you are running this within the Met Office, there may be separate instruction
 
 ### Summary of Key Setup Steps  
 
-_Warning: Use these steps if you know what you’re doing. This NOT a comprehensive list of commands. See details below if you get stuck. _
+_Warning: Use these steps if you know what you’re doing. This NOT a comprehensive list of commands. See details below if you get stuck._
 * Go to a linux terminal and check conda works by running conda env list 
 * Clone the repo git clone https://github.com/informatics-lab/ml_weather_tutorial/ 
 * Try to create a conda env from the requirements file using the following command: 
   * `conda env create --file environments/requirement_sklearn.yml` 
+* Start Jupyter Lab from the created conda environment.
+* Run the notebook from Juyter lab
 
 ## Detailed Information 
 
@@ -36,6 +38,10 @@ Navigate to that directory, and try to set up an environment using the following
 
 `conda env create –file environments/requirements_sklearn.yml`
 
+If the environment installs successfully, you can then activate the environment with the following command:
+
+`conda activate ml_weather_tutorial_skl`
+
 ### Instructions for Met Office
 
 Conda can be quite slow at times to resolve dependencies, especially on the Met Office linux systems. To get around this I have created a “lock file”. This specifies the exact version  of each library and so gets around the problems of dependency resolution, but is a lot less portable and so tends to break after a short time or not work for some people. Install the lock file by running this command (on spice): 
@@ -62,3 +68,5 @@ jupyter lab --port 1234
 ```
 
 NB `/path/to/sample/data/` should be replaced with the actual data path.
+
+Once in jupyter lab, yo can run one of the notebooks, which are the files with the `*.ipynb` extension.
