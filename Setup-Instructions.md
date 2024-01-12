@@ -50,12 +50,12 @@ Conda can be quite slow at times to resolve dependencies, especially on the Met 
 
 ## Sample data
 
-The notebooks use sample data that is available at the links below.  There are 4 datasets. They should be downloaded into a directory where the notebooks can load them
+The notebooks use sample data that is available at the links below.  There are 4 datasets. They should be downloaded into a directory where the notebooks can load them. Create a new directory into which the data should be downloaded. You should then specify the location of the data directory in an environment variable called `${ML_TUTORIAL_DIR}`, which the notebooks will look for. This is described in the section on running the notebooks.
 
-* Rotors example - [Zenodo link](https://zenodo.org/records/7022648)
-  * Additional Rotors data - [Google Drive link](https://drive.google.com/file/d/1nM4DLxdy__bcY3OM692c2xOTibVJDcxL/view?usp=sharing)
-* XBT dataset - [zenodo link](https://zenodo.org/records/7390654)
-* Precipitation Rediagnosis - [Zenodo link](https://zenodo.org/records/10465258)
+* Rotors example - [Zenodo link](https://zenodo.org/records/7022648) - Extract files into the root of `${ML_TUTORIAL_DIR}`.
+  * Additional Rotors data - [Google Drive link](https://drive.google.com/file/d/1nM4DLxdy__bcY3OM692c2xOTibVJDcxL/view?usp=sharing) Extract files into the root of `${ML_TUTORIAL_DIR}`.
+* XBT dataset - [zenodo link](https://zenodo.org/records/7390654) Extract files into the root of `${ML_TUTORIAL_DIR}`.
+* Precipitation Rediagnosis - [Zenodo link](https://zenodo.org/records/10465258). Create a subdirectory of `${ML_TUTORIAL_DIR}` called `prd`, and extract the contents of the file `ml_weather_tutorial_prd.tgz`.
 
 ## Running the notebooks
 
