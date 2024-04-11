@@ -18,7 +18,9 @@ Navigate to the folder you wish to store this tutorial in, and clone the repiosi
 $ git clone https://github.com/informatics-lab/ml_weather_tutorial/ 
 ```
 
-### 2. Build the `conda` environments for this tutorial
+### 2. Set up the `conda` environments for this tutorial
+
+(These instructions are for Met Office IT. General instructions  can be found [here](Setup-Instructions))
 
 If you have never used `conda` on linux before, please follow these instructions to set it up with the required Met Office security precautions:<br>
 https://metoffice.sharepoint.com/sites/TechnologyCommsSite/SitePages/Tooling/Artifactory/Authenticating-Conda-with-Artifactory.aspx 
@@ -28,6 +30,26 @@ You can check whether `conda` is working correctly by running the following comm
 $ conda env list
 ```
 
+For this tutorial, there are conda environments defined in the repository through requirements files. This can be found in the [environments](../../tree/main/environments) folder. There three options for installation
+* Pre-existing environments - You can use these by creating symbolic links to those. 
+* Conda "lock" file - Install a conda envirnment from a platform specific file
+* Conda requirements file - Install conda environment from portable environment specification, which is more likely to work over time and different platforms, but can take a while.
+
+#### Use pre-existing conda environments
+
+Conda environment definiitions are stored in the `~/.conda/envs/` directory on linux. To use a pre-existing environment you need to create a symolic link in that folder to where the environment definiiton is stored. The environments for this tutorial can be found here:
+* scikit-learn - `/project/informatics_lab/data_science_cop/ml_tutorial/conda/ml_weather_tutorial_sklearn/`
+* tensorflow - `/project/informatics_lab/data_science_cop/ml_tutorial/conda/ml_weather_tutorial_tensorflow/`
+
+You then need to create the symbolic links. If the .conda/envs directory does not exist, you may need to create it. The command for creating the symbolic links is:
+```bash
+cd ~/.conda/envs
+ln -s /project/informatics_lab/data_science_cop/ml_tutorial/conda/ml_weather_tutorial_sklearn ml_weather_tutorial_sklearn 
+ln -s /project/informatics_lab/data_science_cop/ml_tutorial/conda/ml_weather_tutorial_tensorflow ml_weather_tutorial_tensorflow
+```
+
+#### Building a conda envrironment from a "lock" file
+
 You can then build the `conda` environments needed for these tutorials using the following commands (these can take a few minutes to complete):
 ```bash
 $ cd ml_weather_tutorial
@@ -35,6 +57,14 @@ $ conda env create --file environments/req_sklearn_spice_lock.yml
 $ conda env create --file environments/req_tensorflow_spice_lock.yml
 ```
 
+#### Building a conda envrironment from scratch
+You can specify a conda environment through a requirements file. See the [general setup instructions](Setup-Instructions) for more info about conda requirements files. These provide a definiiton of the key packages to be installed, but don't specify the exact build or all packages. Conda will workout all the dependencies that need to be installed. The advantage is that this is more robust over time, but the disadvantage is that the dependency can take a long time and a lot of memory. Use of spice for creating large conda environments is recommended, as a VDI can run out of memory.
+
+```bash
+$ cd ml_weather_tutorial
+$ conda env create --file environments/requirements_sklearn.yml
+$ conda env create --file environments/requirements_tensorflow.yml
+```
 ### 3. JupyterHub on SPICE
 
 For these tutorials we will be using JupyterHub on SPICE. This gives us access to more compute resources on SPUCE than using the VDI, and a convenient Jupyter interface to run the tutorial notebooks.
