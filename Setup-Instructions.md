@@ -8,7 +8,7 @@ _Warning: Use these steps if you know what you’re doing. This NOT a comprehens
 * Go to a linux terminal and check conda works by running conda env list 
 * Clone the repo git clone https://github.com/informatics-lab/ml_weather_tutorial/ 
 * Try to create a conda env from the requirements file using the following command: 
-  * `conda env create --file environments/requirement_sklearn.yml` 
+  * `conda env create --file environments/requirements_sklearn.yml` 
 * Start Jupyter Lab from the created conda environment.
 * Run the notebook from Juyter lab
 
