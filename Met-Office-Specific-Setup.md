@@ -3,6 +3,17 @@ In this tutorial we will be using Jupyter Hub on Spice.
 We will be using conda environments for running the data science and machine learning libraries required for this tutorial. 
 It would be best if everyone can try setting up their environment before the start of the tutorial to help things to run smoothly.  
 
+Summary of steps for running on Met Office IT:
+* set up access to jupyterhub on spice (this is recommended over VDI for this tutorial).
+* clone the repository
+* check conda (on linux) work
+* set up access to conda environments (either create on link to existing)
+  * pre-existing environments
+    * scikit-learn - `/project/informatics_lab/data_science_cop/ml_tutorial/conda/ml_weather_tutorial_sklearn/`
+    * tensorflow - `/project/informatics_lab/data_science_cop/ml_tutorial/conda/ml_weather_tutorial_tensorflow/`
+* check you have access to data on `/project/informatics_lab/data_science_cop/ml_tutorial/`
+* try running the first notebook.
+
 ## Setup Steps  
 
 Follow these steps to prepare your compute environment to run the tutorial notebooks.
