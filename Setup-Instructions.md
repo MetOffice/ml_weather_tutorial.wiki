@@ -1,16 +1,15 @@
 In this tutorial we will be using Jupyter Lab. We will be using conda environments for running the data science and machine learning libraries required for this tutorial. If you are using this material as part of a taught course, it would be best if you can try setting up the necessary environments and downloading data before the start of the tutorial to allow things to run more smoothly.  
 
-If you are running this within the Met Office, there may be separate instructions for using Met Office specific IT infrastructure. Contact the person running the course to find out more about the setup instructions that apply to you if you are not sure.
+If you are running this within the Met Office, please see the [Met Office specific instructions](Met-Office-Specific-Setup).
 
 ### Summary of Key Setup Steps  
-
 _Warning: Use these steps if you know what you’re doing. This NOT a comprehensive list of commands. See details below if you get stuck._
-* Go to a linux terminal and check conda works by running conda env list 
-* Clone the repo git clone https://github.com/informatics-lab/ml_weather_tutorial/ 
-* Try to create a conda env from the requirements file using the following command: 
-  * `conda env create --file environments/requirements_sklearn.yml` 
-* Start Jupyter Lab from the created conda environment.
-* Run the notebook from Juyter lab
+* Setup / install conda
+* Clone this repository
+* Create conda envirinments
+* Dowload sample data
+* start jupyter lab
+* try notebooks.
 
 ## Detailed Information 
 
@@ -36,7 +35,7 @@ If that works, we will try to set up a conda environment. We have defined some e
 
 Navigate to that directory, and try to set up an environment using the following command: 
 
-`conda env create –file environments/requirements_sklearn.yml`
+`conda env create –-file environments/requirements_sklearn.yml`
 
 If the environment installs successfully, you can then activate the environment with the following command:
 
