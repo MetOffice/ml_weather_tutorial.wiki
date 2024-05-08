@@ -83,8 +83,8 @@ For these tutorials we will be using JupyterHub on SPICE. This gives us access t
 
 Start your own JupyterHub session on SPICE by going to https://jupyterhub.metoffice.gov.uk/. We recommend launching it in a web-browser on Windows for a smoother experience, but it will work on your VDI too.
 Recommended resources
-* *Number of processes `4`
-* Memory `16G`
+* *Number of processes* `4`
+* *Memory* `16G`
 * Time - this depends on how long you're using it for, in the tutorial I recommend `300`, which is 5 hours to cover the whole tutorial
 
 You will need to log in with your **LINUX** username and password. This is the same the same used to log into other linux systems, such as VDI, if you have one. This is **not** your Windows username or email address.
