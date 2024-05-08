@@ -26,7 +26,7 @@ You can also log in through remote desktop to `elsra1`, or you can open a termin
 Navigate to the folder you wish to store this tutorial in, and clone the repiository using:
 
 ```bash
-$ git clone https://github.com/informatics-lab/ml_weather_tutorial/ 
+git clone https://github.com/informatics-lab/ml_weather_tutorial/ 
 ```
 
 ### 2. Set up the `conda` environments for this tutorial
@@ -38,7 +38,7 @@ https://metoffice.sharepoint.com/sites/TechnologyCommsSite/SitePages/Tooling/Art
 
 You can check whether `conda` is working correctly by running the following command, which should list all available `conda` environments on your system:
 ```bash
-$ conda env list
+conda env list
 ```
 
 For this tutorial, there are conda environments defined in the repository through requirements files. This can be found in the [environments](../../tree/main/environments) folder. There three options for installation
