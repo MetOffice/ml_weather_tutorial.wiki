@@ -63,18 +63,18 @@ ln -s /project/informatics_lab/data_science_cop/ml_tutorial/conda/ml_weather_tut
 
 You can then build the `conda` environments needed for these tutorials using the following commands (these can take a few minutes to complete):
 ```bash
-$ cd ml_weather_tutorial
-$ conda env create --file environments/req_sklearn_spice_lock.yml
-$ conda env create --file environments/req_tensorflow_spice_lock.yml
+cd ml_weather_tutorial
+conda env create --file environments/req_sklearn_spice_lock.yml
+conda env create --file environments/req_tensorflow_spice_lock.yml
 ```
 
 #### Building a conda envrironment from scratch
 You can specify a conda environment through a requirements file. See the [general setup instructions](Setup-Instructions) for more info about conda requirements files. These provide a definiiton of the key packages to be installed, but don't specify the exact build or all packages. Conda will workout all the dependencies that need to be installed. The advantage is that this is more robust over time, but the disadvantage is that the dependency can take a long time and a lot of memory. Use of spice for creating large conda environments is recommended, as a VDI can run out of memory.
 
 ```bash
-$ cd ml_weather_tutorial
-$ conda env create --file environments/requirements_sklearn.yml
-$ conda env create --file environments/requirements_tensorflow.yml
+cd ml_weather_tutorial
+conda env create --file environments/requirements_sklearn.yml
+conda env create --file environments/requirements_tensorflow.yml
 ```
 ### 3. JupyterHub on SPICE
 
