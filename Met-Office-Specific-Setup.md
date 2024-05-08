@@ -13,6 +13,7 @@ Summary of steps for running on Met Office IT:
     * tensorflow - `/project/informatics_lab/data_science_cop/ml_tutorial/conda/ml_weather_tutorial_tensorflow/`
 * check you have access to data on `/project/informatics_lab/data_science_cop/ml_tutorial/`
 * try running the first notebook.
+  * **PLEASE NOTE - You do not need to download the data on Met Office systems.** The instructions in the general setup do not apply, as the data is stored in a central location on Met Office IT `/project/informatics_lab/data_science_cop/ml_tutorial`. This is the default location where the notebooks look for the data, so no data set up is required for MO IT systems.
 
 ## Setup Steps  
 
@@ -23,7 +24,7 @@ This should be done in a Linux terminal.
 If you have a VDI, log into your VDI and launch a terminal.
 You can also log in through remote desktop to `elsra1`, or you can open a terminal through JupyterHub on SPICE.
 
-Navigate to the folder you wish to store this tutorial in, and clone the repiository using:
+Navigate to the folder you wish to store this tutorial in, and clone the repository using:
 
 ```bash
 git clone https://github.com/informatics-lab/ml_weather_tutorial/ 
@@ -81,6 +82,10 @@ conda env create --file environments/requirements_tensorflow.yml
 For these tutorials we will be using JupyterHub on SPICE. This gives us access to more compute resources on SPUCE than using the VDI, and a convenient Jupyter interface to run the tutorial notebooks.
 
 Start your own JupyterHub session on SPICE by going to https://jupyterhub.metoffice.gov.uk/. We recommend launching it in a web-browser on Windows for a smoother experience, but it will work on your VDI too.
+Recommended resources
+* *Number of processes `4`
+* Memory `16G`
+* Time - this depends on how long you're using it for, in the tutorial I recommend `300`, which is 5 hours to cover the whole tutorial
 
 You will need to log in with your **LINUX** username and password. This is the same the same used to log into other linux systems, such as VDI, if you have one. This is **not** your Windows username or email address.
 
