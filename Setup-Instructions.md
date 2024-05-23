@@ -45,7 +45,7 @@ If the environment installs successfully, you can then activate the environment 
 
 Conda can be quite slow at times to resolve dependencies, especially on the Met Office linux systems. To get around this I have created a “lock file”. This specifies the exact version  of each library and so gets around the problems of dependency resolution, but is a lot less portable and so tends to break after a short time or not work for some people. Install the lock file by running this command (on spice): 
 
-`conda env create –file environments/req_sklearn_spice_lock.yml`
+`conda env create -–file environments/req_sklearn_spice_lock.yml`
 
 ## Sample data
 
